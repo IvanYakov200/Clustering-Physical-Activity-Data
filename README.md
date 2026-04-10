@@ -180,7 +180,7 @@ jupyter notebook main.ipynb
 
 Для вопросов и предложений по проекту:
 - **GitHub**: [IvanYakov200](https://github.com/IvanYakov200)
-- **Email**: ivan.yakovlev@example.com (замените на реальный email)
+- **Email**: ivanyakov200@gmail.com
 
 ---
 
